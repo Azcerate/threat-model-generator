@@ -1,0 +1,26 @@
+name: Patient Telemetry Gateway
+description: >
+  Edge gateway that ingests vitals from a bedside medical device, forwards them
+  to a cloud API, and exposes an LLM-powered clinician summary assistant.
+
+elements:
+  - name: Bedside Device
+    type: external_entity
+  - name: Clinician Browser
+    type: external_entity
+  - name: Telemetry Ingest API
+    type: process
+    crosses_trust_boundary: true
+  - name: Summary Assistant Service
+    type: process
+    crosses_trust_boundary: true
+  - name: Patient Vitals Store
+    type: data_store
+  - name: Device -> Ingest flow
+    type: data_flow
+    crosses_trust_boundary: true
+  - name: Ingest -> Vitals Store flow
+    type: data_flow
+
+ai_components:
+  - name: Clinician Summary LLM

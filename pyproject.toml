@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threat-model-generator"
+version = "0.1.0"
+description = "Generate STRIDE threat models with MITRE ATT&CK/ATLAS and OWASP LLM mappings from a YAML system description."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6.0"]
+
+[project.scripts]
+threatmodel = "threatmodel.cli:main"
