@@ -1,11 +1,11 @@
-# threat-model-generator
+﻿# Threat-Model-Generator
 
-Generate a **STRIDE threat model** from a simple YAML description of your system —
+Generate a **STRIDE threat model** from a simple YAML description of your system â€”
 with **MITRE ATT&CK**, **MITRE ATLAS**, and **OWASP LLM Top 10** mappings, and
 recommended controls. Built for product security engineers who want a fast,
 repeatable first-pass model they can drop into a design review or PR.
 
-> Curated starting point for engineering discussion — not a replacement for
+> Curated starting point for engineering discussion â€” not a replacement for
 > expert threat modeling. All mappings are documented and editable in
 > `threatmodel/knowledge.py`.
 
@@ -13,8 +13,8 @@ repeatable first-pass model they can drop into a design review or PR.
 
 Threat modeling stalls because it is slow and inconsistent. This tool turns a
 data-flow description into a structured, framework-mapped model in seconds, so
-the human time goes to judgment — picking the real risks and the right
-mitigations — instead of formatting a table. The `--ai` flag extends the same
+the human time goes to judgment â€” picking the real risks and the right
+mitigations â€” instead of formatting a table. The `--ai` flag extends the same
 model to LLM features, which most STRIDE tools ignore.
 
 ## Install
@@ -61,7 +61,7 @@ examples/system.yaml --ai` to see the output.
 
 ## Frameworks referenced
 
-STRIDE · MITRE ATT&CK Enterprise · MITRE ATLAS · OWASP Top 10 for LLM
+STRIDE Â· MITRE ATT&CK Enterprise Â· MITRE ATLAS Â· OWASP Top 10 for LLM
 Applications (2025). Technique IDs are curated; verify against current revisions.
 
 ## Development
@@ -73,4 +73,4 @@ pytest -q
 
 ## License
 
-MIT © 2026 Anthony N. Saunders
+MIT Â© 2026 Anthony N. Saunders
